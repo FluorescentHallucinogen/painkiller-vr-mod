@@ -12,7 +12,7 @@ It was tested only with [*PainKiller: Black Edition* on Steam](https://store.ste
 
 ## Install
 
-1. Download the [ZIP archive with the mod](https://github.com/FluorescentHallucinogen/painkiller-vr-mod/releases/latest/download/painkiller-vr-mod_0.1.9.zip).
+1. Download the [ZIP archive with the mod](https://github.com/FluorescentHallucinogen/painkiller-vr-mod/releases/latest/download/painkiller-vr-mod_0.1.10.zip).
 
 2. Place the `*.exe` and `*.dll` files from the ZIP archive’s `/Bin` directory into the game’s `/Bin` directory.
 
@@ -22,7 +22,7 @@ It was tested only with [*PainKiller: Black Edition* on Steam](https://store.ste
 
 2. Add the `Cfg.VideoVR = true` line and save the file.
 
-## Controls
+## Default controls
 
 ![Controls](controls.png)
 
